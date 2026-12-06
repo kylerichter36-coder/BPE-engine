@@ -1,36 +1,13 @@
 # BPE engine
 
-BPEv1 is a small bipropellant rocket engine I designed in 2026. It runs on nitrous oxide and ethanol. The design is complete on paper. It has not been built or fired.
+BPEv1 is a small bipropellant rocket engine I designed in 2026 that runs on nitrous oxide and ethanol. Right now it's just a paper/CAD design—nothing has been machined or fired yet.
 
-This repo is the frozen version one record. Version one is the proof of concept. I am not building it. The money I am asking for is for version two, which takes what I learned from BPEv1 and makes the engine machine friendly.
+I'm not actually building v1. When I sent the drawings out for quotes, a machine shop turned down the chamber jacket because the 1.00 mm wall was too thin and would crumble during machining. So v1 is staying here as the proof-of-concept record, and the funding I'm asking for is for v2, which bumps the wall thickness to 2.5 mm, adds a replaceable throat, and makes the whole thing easier to machine.
 
 ![Assembled BPEv1](renders/assembled.png)
 
-## What is here
+## Current status
 
-1. Six machined parts in STEP and drawing form.
-2. Two A3 drawing sheets.
-3. A quote pack I sent to machine shops.
-4. A build journal and a bill of materials in CSV form.
-5. A few rendered views of the assembly.
+The CAD assembly, 2D drawings, STEP files, and renders are all done. All the thrust, Isp, and mass flow numbers on the sheets are hand calculations—there's no hot-fire data or real test numbers yet.
 
-## Status
-
-The CAD assembly, drawing set and renders are done. There is no hot fire data and no measured thrust. Thrust, Isp and mass flow in the sheets are hand calculations, not test results.
-
-One shop declined the chamber jacket because the drawing calls for a 1.00 mm wall after machining. They said it would crumble. That became one of the reasons version two exists. Version two uses a 2.5 mm wall, a replaceable throat and a liquid cooled body. The funding request is for that build, with a locked cap of $1,000.
-
-## Files
-
-1. `bom_v1.csv` lists the version one proof of concept parts.
-2. `bom_v2.csv` is the locked version two funding cap in USD.
-3. `JOURNAL.md` records what was done in version one and what is still open.
-4. `FUNDING.md` is the short funding note.
-5. `drawings/` holds the six part drawings and the two A3 sheets.
-6. `step/` holds the six STEP files and the spark plug reference model.
-7. `renders/` holds a few views of the assembly.
-8. `rfq/` holds the quote request pack.
-
-## Version
-
-BPEv1. Frozen on 6 December 2026. Version two will be stored separately when it exists.
+The v2 funding request is capped at $1,000 USD (see `bom_v2.csv` and `FUNDING.md`).

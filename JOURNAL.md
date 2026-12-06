@@ -1,34 +1,14 @@
 # Journal
 
-## BPEv1, frozen 6 December 2026
+## 6 December 2026 - Freezing BPEv1
 
-I started BPEv1 as a paper design for a small nitrous oxide and ethanol engine. I wanted a drawing set that another person could quote and build.
+I started BPEv1 as a paper design for a small nitrous oxide and ethanol engine, mostly to get a full drawing set together that a machine shop could actually quote.
 
-What I made:
+I put together the FreeCAD assembly (61 parts), six part drawings, two A3 sheets, STEP exports, and some Cycles renders, then sent a quote pack out to local shops.
 
-1. A FreeCAD assembly with 61 solid parts.
-2. Six component drawings and two A3 sheets.
-3. STEP exports for the six machined parts.
-4. Cycles renders, including a section view and an exploded view.
-5. A quote pack and emails to machine shops.
+The first shop came back and said they couldn't machine the 1.00 mm wall on the chamber jacket without it crumbling, and another shop gave me a 2.5 mm minimum wall limit. Instead of hacking up the v1 drawings, I'm freezing v1 here as-is and moving to v2 with a 2.5 mm wall, a replaceable throat, a liquid-cooled body, and a more machine-friendly injector.
 
-What is real:
-
-1. The geometry and tolerances on the drawings.
-2. The hand calculations for thrust, Isp and mass flow.
-3. The masses from solid volume times nominal density.
-
-What is not real yet:
-
-1. No metal has been cut.
-2. No hot fire test.
-3. No measured thrust, chamber pressure or wall temperature.
-4. No supplier for the graphite grade.
-5. No spark plug part number or reach.
-6. No torque spec for the M3 fasteners.
-
-The first shop I contacted said they could not machine the 1.00 mm wall on the chamber jacket. They thought it would crumble. Another shop gave a 2.5 mm minimum wall. That conflicts with the BPEv1 drawing. I have kept BPEv1 unchanged so the record stays honest. Version two will solve that problem.
-
-Version one is the proof of concept. I am not building it. The funding request is for version two. That means a 2.5 mm wall, a replaceable throat, a liquid cooled body and a more machine friendly injector. The controller is not in this budget.
-
-The drawing set is the design. The renders are only pictures. Nothing here is flight hardware.
+Still open / not done yet:
+- No metal cut or hot-fire tests yet (all thrust/Isp numbers are hand calcs)
+- Need to pick a specific graphite grade and supplier
+- Need an exact spark plug part number/reach and M3 fastener torque specs
