@@ -1,7 +1,7 @@
 item,qty,work_or_part,cap_usd,notes,link
-1,1,Main chamber body with 2.5 mm wall and water jacket,300,"Turned and milled from 304 stainless or a copper liner with a steel outer shell.",https://www.pcbway.com/rapid-prototyping/manufacture/?type=2
-2,2,Replaceable graphite throat inserts,80,One fitted and one spare for testing.,https://www.pcbway.com/rapid-prototyping/manufacture/?type=2
-3,1,Injector head with simple larger orifices,180,No 0.40 mm micro drilling.,https://www.pcbway.com/rapid-prototyping/manufacture/?type=2
+1,1,Main chamber body with 2.5 mm wall and water jacket,300,"Turned and milled from 304 stainless (NSSC Pomona, Kempton Park).",https://www.nssc.co.za/
+2,2,Replaceable graphite throat inserts,80,One fitted and one spare for testing (UniGraf Gauteng).,https://www.unigraf.co.za/
+3,1,Injector head with simple larger orifices,180,No 0.40 mm micro drilling (NSSC Pomona, Kempton Park).,https://www.nssc.co.za/
 4,1,"M5 bolts, washers, nuts and seals",80,Larger fasteners give enough head clearance.,https://za.rs-online.com/web/c/fasteners-fixings/
 5,1,N2O cylinder regulator and relief valve,150,50 bar service.,https://za.rs-online.com/web/c/pneumatics-hydraulics/
 6,1,Fuel tank nitrogen pressurant and tubing,100,Nitrogen pressurises the ethanol tank.,https://za.rs-online.com/web/c/pneumatics-hydraulics/
