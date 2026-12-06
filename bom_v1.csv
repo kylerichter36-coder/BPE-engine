@@ -1,0 +1,13 @@
+item,qty,part,material,notes
+1,1,Graphite throat insert,"Isostatic graphite, density at least 1.80 g/cm3","Throat 20.38 mm, OD 50.14 mm, length 211 mm."
+2,1,Nozzle throat jacket,303 or 304 stainless,"Flange 68.40 mm. Internal cone mates to the graphite."
+3,1,Combustion chamber jacket,303 or 304 stainless,"1.00 mm wall. Bore 50.42 mm. Shops declined this."
+4,1,Cap bottom faceplate,303 stainless,"32 x 0.40 mm film holes and 6 x 0.83 mm orifices."
+5,1,Cap middle manifold,303 stainless,Fuel gallery and film arcs.
+6,1,Cap top fittings plate,303 stainless,Four ferrule stubs.
+7,18,M3 A4-70 socket head bolts,Stainless,Six inner, six upper, six lower.
+8,36,M3 washers,Stainless,Two per bolt in the CAD model.
+9,18,M3 nuts,Stainless,One per bolt in the CAD model.
+10,1,Spark plug,1/4-32 UNEF,Part number, reach and heat range not chosen yet.
+11,1,Loctite 518,Sealant,Flange faces.
+12,1,Loctite 638,Retaining compound,Post sleeve.

@@ -1,0 +1,11 @@
+item,qty,work_or_part,cap_usd,notes
+1,1,Main chamber body with 2.5 mm wall and water jacket,300,"Turned and milled from 304 stainless or a copper liner with a steel outer shell."
+2,2,Replaceable graphite throat inserts,80,One fitted and one spare for testing.
+3,1,Injector head with simple larger orifices,180,No 0.40 mm micro drilling.
+4,1,"M5 bolts, washers, nuts and seals",80,Larger fasteners give enough head clearance.
+5,1,N2O cylinder regulator and relief valve,150,50 bar service.
+6,1,Fuel tank nitrogen pressurant and tubing,100,Nitrogen pressurises the ethanol tank.
+7,1,Coolant pump radiator and hoses,60,Water and glycol loop.
+8,1,Three solenoid valves and fittings,40,"Fuel, oxidiser and purge. The controller is not included."
+9,1,Test consumables,10,"Ethanol, nitrous oxide and nitrogen for first tests."
+TOTAL,,1000,"Locked cap in USD. If the money runs out, the build stops."
