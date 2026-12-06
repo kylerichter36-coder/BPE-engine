@@ -1,0 +1,8 @@
+*.FCStd
+*.FCStd1
+*.blend
+*.blend1
+_legacy/
+bpe_meshes_cut.json
+renders/orthographic/03_top.png
+*.tmp

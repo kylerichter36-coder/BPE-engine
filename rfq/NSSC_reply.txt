@@ -1,0 +1,11 @@
+From the email thread, 30 November 2026.
+
+I asked National Stainless Steel Centre to quote the six parts.
+
+Their first reply said they would not be able to do the items. The reason given was that the wall thickness is 1 mm after machining and they believed the parts would crumble during machining.
+
+When I asked for the minimum thickness they could work with, they said 2.5 mm wall thickness, which is 5 mm in diameter.
+
+That is the blocker for the chamber jacket in BPEv1. Drawing 03 calls for 1.00 mm wall with a minimum of 0.95 mm.
+
+No quote was received.
